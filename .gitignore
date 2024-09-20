@@ -30,7 +30,8 @@ build/
 !**/src/test/**/build/
 
 ### VS Code ###
-.vscode/
 
 ### Properties ###
 src/main/resources/application.properties
+config.bat
+node_modules
